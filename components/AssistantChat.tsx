@@ -15,7 +15,7 @@ type AssistantChatProps = {
 
 const translations = {
   es: {
-    welcome: "Hola, soy el asistente de Gleam Peak AI. ¿Quieres saber cómo funcionan Gleam Peak Control y Gleam Peak Passport, o tienes un caso concreto en mente?",
+    welcome: "Hola, soy el asistente de esta web. ¿Quieres saber cómo funcionan Gleam Peak Control y Gleam Peak Passport, o tienes un caso concreto en mente?",
     placeholder: "Escribe tu mensaje…",
     thinking: "Analizando…",
     error:
@@ -28,7 +28,7 @@ const translations = {
     notice: "Las respuestas las genera un proveedor externo. No escribas datos confidenciales.",
   },
   en: {
-    welcome: "Hi, I'm the Gleam Peak AI assistant. Would you like to know how Gleam Peak Control and Gleam Peak Passport work, or do you have a specific use case in mind?",
+    welcome: "Hi, I'm this website's assistant. Would you like to know how Gleam Peak Control and Gleam Peak Passport work, or do you have a specific use case in mind?",
     placeholder: "Write your message…",
     thinking: "Thinking…",
     error:
@@ -198,7 +198,7 @@ export default function AssistantChat({
            <div className="mb-4 flex items-center justify-between">
   <div>
     <h2 id="assistant-title" className="text-[15px] font-semibold text-white">
-      {lang === "es" ? "Asistente de Gleam Peak AI" : "Gleam Peak AI Assistant"}
+      {lang === "es" ? "Asistente" : "Assistant"}
     </h2>
 
     
