@@ -8,18 +8,19 @@ type LegalDoc = {
   sections: { title: string; body: string[] }[];
 };
 
-// The controller details (art. 13 GDPR, art. 10 LSSI) still have to be added once the company is constituted.
+// Controller and owner details (art. 13 GDPR, art. 10 LSSI): Gleam Peak AI, S.L.
 export const privacy: Record<Lang, LegalDoc> = {
   es: {
     eyebrow: "Gleam Peak AI",
     title: "Política de privacidad",
     intro: "Esta política explica cómo tratamos los datos personales que nos facilitas a través de este sitio web.",
-    updated: "Última actualización: noviembre de 2026",
+    updated: "Última actualización: diciembre de 2026",
     sections: [
       {
         title: "1. Responsable del tratamiento",
         body: [
-          "Gleam Peak AI.",
+          "Gleam Peak AI, S.L. (Sociedad Unipersonal), con NIF B05895347 y domicilio social en calle Escocia 67, 08016 Barcelona (España).",
+          "Inscrita en el Registro Mercantil de Barcelona, hoja B-667405, folio 1, inscripción 1.ª, I.R.U.S. 1000482290882.",
           "Contacto para cualquier cuestión sobre privacidad: hello@gleampeak.ai.",
         ],
       },
@@ -65,12 +66,13 @@ export const privacy: Record<Lang, LegalDoc> = {
     eyebrow: "Gleam Peak AI",
     title: "Privacy policy",
     intro: "This policy explains how we process the personal data you share with us through this website.",
-    updated: "Last updated: November 2026",
+    updated: "Last updated: December 2026",
     sections: [
       {
         title: "1. Data controller",
         body: [
-          "Gleam Peak AI.",
+          "Gleam Peak AI, S.L. (single-member limited company), tax ID (NIF) B05895347, registered office at calle Escocia 67, 08016 Barcelona (Spain).",
+          "Registered in the Barcelona Commercial Register (Registro Mercantil de Barcelona), sheet B-667405, folio 1, entry 1, I.R.U.S. 1000482290882.",
           "Contact for any privacy matter: hello@gleampeak.ai.",
         ],
       },
@@ -119,12 +121,13 @@ export const terms: Record<Lang, LegalDoc> = {
     eyebrow: "Gleam Peak AI",
     title: "Términos de uso",
     intro: "Estos términos regulan el uso del sitio web de Gleam Peak AI.",
-    updated: "Última actualización: noviembre de 2026",
+    updated: "Última actualización: diciembre de 2026",
     sections: [
       {
         title: "1. Titular del sitio",
         body: [
-          "Este sitio pertenece a Gleam Peak AI.",
+          "Este sitio pertenece a Gleam Peak AI, S.L. (Sociedad Unipersonal), con NIF B05895347 y domicilio social en calle Escocia 67, 08016 Barcelona (España).",
+          "Inscrita en el Registro Mercantil de Barcelona, hoja B-667405, folio 1, inscripción 1.ª, I.R.U.S. 1000482290882.",
           "Contacto: hello@gleampeak.ai.",
         ],
       },
@@ -170,12 +173,13 @@ export const terms: Record<Lang, LegalDoc> = {
     eyebrow: "Gleam Peak AI",
     title: "Terms of use",
     intro: "These terms govern the use of the Gleam Peak AI website.",
-    updated: "Last updated: November 2026",
+    updated: "Last updated: December 2026",
     sections: [
       {
         title: "1. Website owner",
         body: [
-          "This website belongs to Gleam Peak AI.",
+          "This website belongs to Gleam Peak AI, S.L. (single-member limited company), tax ID (NIF) B05895347, registered office at calle Escocia 67, 08016 Barcelona (Spain).",
+          "Registered in the Barcelona Commercial Register (Registro Mercantil de Barcelona), sheet B-667405, folio 1, entry 1, I.R.U.S. 1000482290882.",
           "Contact: hello@gleampeak.ai.",
         ],
       },

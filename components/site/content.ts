@@ -156,7 +156,7 @@ const es = {
     },
     who: {
       title: "Quién está detrás",
-      text: "Gleam Peak AI es hoy un proyecto en fase de prototipo, impulsado por su fundadora. La sociedad se está constituyendo. Hasta entonces no firmamos contratos ni tratamos datos operativos de clientes. Los datos de contacto que nos envíes por el formulario se tratan como explica la política de privacidad. Si quieres saber quién está detrás antes de una reunión, escríbenos y te lo contamos.",
+      text: "Gleam Peak AI es hoy un proyecto en fase de prototipo, impulsado por su fundadora. La empresa titular es Gleam Peak AI, S.L., con sede en Barcelona. En esta fase todavía no tratamos datos operativos de clientes. Los datos de contacto que nos envíes por el formulario se tratan como explica la política de privacidad. Si quieres saber quién está detrás antes de una reunión, escríbenos y te lo contamos.",
     },
     otherTitle: "Otras formas de colaborar",
     options: ["Codiseño de un caso seguro con una administración pública", "Proyecto de investigación o consorcio europeo", "Colaboración tecnológica, académica o criptográfica", "Conversación con inversores especializados en infraestructura de IA"],
@@ -334,7 +334,7 @@ const en: Content = {
     },
     who: {
       title: "Who is behind it",
-      text: "Gleam Peak AI is currently a prototype-stage project led by its founder. The company is being incorporated. Until then, we do not sign contracts or process clients' operational data. The contact details you send us through the form are handled as explained in the privacy policy. If you would like to know who is behind it before a meeting, write to us and we will tell you.",
+      text: "Gleam Peak AI is currently a prototype-stage project led by its founder. The company behind it is Gleam Peak AI, S.L., based in Barcelona. At this stage we do not yet process clients' operational data. The contact details you send us through the form are handled as explained in the privacy policy. If you would like to know who is behind it before a meeting, write to us and we will tell you.",
     },
     otherTitle: "Other ways to work with us",
     options: ["Co-designing a safe use case with a public authority", "A research project or European consortium", "Technology, academic or cryptographic collaboration", "A conversation with investors focused on AI infrastructure"],
