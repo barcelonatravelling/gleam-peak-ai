@@ -679,6 +679,20 @@ a.card:hover::before, .card-link:hover::before { opacity: 1; }
   .js .reveal { opacity: 1; transform: none; }
 }
 
+
+/* Assistant button: gentle floating and a soft glow pulse. Turned off by the reduced-motion rule below. */
+@keyframes assistantFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-7px) rotate(-4deg); }
+}
+@keyframes assistantGlow {
+  0%, 100% { opacity: .55; transform: scale(.9); }
+  50% { opacity: 1; transform: scale(1.18); }
+}
+.assistant-float { animation: assistantFloat 3.6s ease-in-out infinite; }
+.assistant-glow { animation: assistantGlow 3.6s ease-in-out infinite; }
+.group:hover .assistant-float { animation-play-state: paused; }
+
 @media (prefers-reduced-motion: reduce) {
   .site-header::after { display: none; }
   .js .reveal > *, .js .sequence * { opacity: 1 !important; transform: none !important; }

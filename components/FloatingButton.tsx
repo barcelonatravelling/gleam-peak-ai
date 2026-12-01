@@ -23,8 +23,8 @@ export default function FloatingButton({ lang }: FloatingButtonProps) {
         className="group"
         aria-label={lang === "es" ? "Abrir asistente" : "Open assistant"}
       >
-        <div className="relative h-[44px] w-[44px] sm:h-[64px] sm:w-[64px]">
-          <div className="absolute inset-0 rounded-full bg-fuchsia-500/20 blur-xl transition duration-300 group-hover:bg-fuchsia-500/40 sm:bg-fuchsia-500/40 sm:group-hover:bg-fuchsia-500/60" />
+        <div className="assistant-float relative h-[44px] w-[44px] sm:h-[64px] sm:w-[64px]">
+          <div className="assistant-glow absolute inset-0 rounded-full bg-fuchsia-500/20 blur-xl transition duration-300 group-hover:bg-fuchsia-500/40 sm:bg-fuchsia-500/40 sm:group-hover:bg-fuchsia-500/60" />
 
           <Image
             src="/assistant-icon.webp"
