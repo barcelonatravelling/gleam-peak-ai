@@ -67,6 +67,7 @@ const pages: Record<Lang, Record<RouteKey, PageMeta>> = {
     },
     terms: { title: "Términos de uso", description: "Condiciones de uso del sitio web de Gleam Peak AI." },
     legalNotice: { title: "Aviso legal", description: "Datos del titular del sitio web: Gleam Peak AI, S.L." },
+    cookies: { title: "Política de cookies", description: "Este sitio no usa cookies de analítica ni de publicidad. Qué tecnologías usa y por qué no hace falta un aviso de cookies." },
     techDesign: {
       title: "Diseño técnico de Gleam Peak Control y Gleam Peak Passport",
       description:
@@ -121,6 +122,7 @@ const pages: Record<Lang, Record<RouteKey, PageMeta>> = {
     },
     terms: { title: "Terms of use", description: "Terms of use of the Gleam Peak AI website." },
     legalNotice: { title: "Legal notice", description: "Details of the website owner: Gleam Peak AI, S.L." },
+    cookies: { title: "Cookie policy", description: "This website uses no analytics or advertising cookies. Which technologies it uses and why no cookie banner is needed." },
     techDesign: {
       title: "Technical design of Gleam Peak Control and Gleam Peak Passport",
       description:

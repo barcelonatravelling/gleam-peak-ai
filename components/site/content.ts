@@ -6,9 +6,9 @@ type Message = readonly [number, number, string];
 type FlowRow = readonly [string, string, string, "pass" | "hold"];
 
 const es = {
-  nav: { home: "Inicio", gateway: "Control", passport: "Passport", applications: "Soluciones", principles: "Principios", security: "Seguridad", resources: "Recursos", talk: "Hablemos", privacy: "Privacidad", terms: "Términos", legalNotice: "Aviso legal", techDesign: "Diseño técnico" },
+  nav: { home: "Inicio", gateway: "Control", passport: "Passport", applications: "Soluciones", principles: "Principios", security: "Seguridad", resources: "Recursos", talk: "Hablemos", privacy: "Privacidad", terms: "Términos", legalNotice: "Aviso legal", cookies: "Cookies", techDesign: "Diseño técnico" },
   a11y: { skip: "Saltar al contenido", switchLang: "Cambiar idioma", openMenu: "Abrir menú", closeMenu: "Cerrar menú", mainNav: "Navegación principal", mobileNav: "Navegación móvil", homeLink: "Gleam Peak AI, inicio" },
-  footer: { line: "Controla lo que hacen tus agentes de IA y demuéstralo sin revelar datos.", privacy: "Privacidad", terms: "Términos", legalNotice: "Aviso legal", product: "Producto", company: "Proyecto", legal: "Legal" },
+  footer: { line: "Controla lo que hacen tus agentes de IA y demuéstralo sin revelar datos.", privacy: "Privacidad", terms: "Términos", legalNotice: "Aviso legal", cookies: "Cookies", product: "Producto", company: "Proyecto", legal: "Legal" },
   common: { development: "Prototipo en desarrollo", discover: "Conocer Control" },
   visual: {
     label: "Ilustración de una operación protegida",
@@ -185,9 +185,9 @@ const es = {
 type Content = typeof es;
 
 const en: Content = {
-  nav: { home: "Home", gateway: "Control", passport: "Passport", applications: "Solutions", principles: "Principles", security: "Security", resources: "Resources", talk: "Let's talk", privacy: "Privacy", terms: "Terms", legalNotice: "Legal notice", techDesign: "Technical design" },
+  nav: { home: "Home", gateway: "Control", passport: "Passport", applications: "Solutions", principles: "Principles", security: "Security", resources: "Resources", talk: "Let's talk", privacy: "Privacy", terms: "Terms", legalNotice: "Legal notice", cookies: "Cookies", techDesign: "Technical design" },
   a11y: { skip: "Skip to content", switchLang: "Change language", openMenu: "Open menu", closeMenu: "Close menu", mainNav: "Main navigation", mobileNav: "Mobile navigation", homeLink: "Gleam Peak AI, home" },
-  footer: { line: "Control what your AI agents do and prove it without revealing data.", privacy: "Privacy", terms: "Terms", legalNotice: "Legal notice", product: "Product", company: "Project", legal: "Legal" },
+  footer: { line: "Control what your AI agents do and prove it without revealing data.", privacy: "Privacy", terms: "Terms", legalNotice: "Legal notice", cookies: "Cookies", product: "Product", company: "Project", legal: "Legal" },
   common: { development: "Prototype in development", discover: "Discover Control" },
   visual: {
     label: "Illustration of a protected operation",

@@ -1,11 +1,11 @@
 "use client";
 
 import { useLang } from "./LangContext";
-import { legalNotice, privacy, terms } from "./legal";
+import { cookies, legalNotice, privacy, terms } from "./legal";
 
-export function LegalPage({ kind }: { kind: "privacy" | "terms" | "legalNotice" }) {
+export function LegalPage({ kind }: { kind: "privacy" | "terms" | "legalNotice" | "cookies" }) {
   const { lang } = useLang();
-  const doc = { privacy, terms, legalNotice }[kind][lang];
+  const doc = { privacy, terms, legalNotice, cookies }[kind][lang];
   return (
     <div className="page">
       <section className="subhero">

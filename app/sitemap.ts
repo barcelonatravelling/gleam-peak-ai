@@ -8,6 +8,7 @@ const priority: Partial<Record<RouteKey, number>> = {
   privacy: 0.3,
   terms: 0.3,
   legalNotice: 0.3,
+  cookies: 0.3,
   articleAuthorise: 0.6,
   articleAiAct: 0.6,
   articleMcp: 0.6,

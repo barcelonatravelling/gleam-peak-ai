@@ -64,6 +64,9 @@ export default function Footer() {
                 <Link href={href("legalNotice")}>{t.footer.legalNotice}</Link>
               </li>
               <li>
+                <Link href={href("cookies")}>{t.footer.cookies}</Link>
+              </li>
+              <li>
                 <a href="mailto:hello@gleampeak.ai">hello@gleampeak.ai</a>
               </li>
             </ul>
