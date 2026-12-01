@@ -229,7 +229,7 @@ export const legalNotice: Record<Lang, LegalDoc> = {
       {
         title: "1. Titular del sitio",
         body: [
-          "Denominación social: Gleam Peak AI, S.L. (Sociedad Unipersonal).",
+          "Denominación social: Gleam Peak AI, S.L.",
           "NIF: B05895347.",
           "Domicilio social: calle Escocia 67, 08016 Barcelona (España).",
           "Datos registrales: inscrita en el Registro Mercantil de Barcelona, hoja B-667405, folio 1, inscripción 1.ª, I.R.U.S. 1000482290882.",
@@ -253,7 +253,7 @@ export const legalNotice: Record<Lang, LegalDoc> = {
       {
         title: "1. Website owner",
         body: [
-          "Company name: Gleam Peak AI, S.L. (single-member limited company).",
+          "Company name: Gleam Peak AI, S.L.",
           "Tax ID (NIF): B05895347.",
           "Registered office: calle Escocia 67, 08016 Barcelona (Spain).",
           "Registry details: registered in the Barcelona Commercial Register (Registro Mercantil de Barcelona), sheet B-667405, folio 1, entry 1, I.R.U.S. 1000482290882.",
