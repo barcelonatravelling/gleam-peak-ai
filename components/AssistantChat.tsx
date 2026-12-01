@@ -197,9 +197,10 @@ export default function AssistantChat({
             className="absolute bottom-20 right-3 w-[390px] max-w-[calc(100vw-24px)] sm:bottom-24 sm:right-6 rounded-2xl bg-[#0a0614]/95 p-4 text-white shadow-2xl ring-1 ring-white/10 backdrop-blur-xl">
            <div className="mb-4 flex items-center justify-between">
   <div>
-    <h2 id="assistant-title" className="text-[15px] font-semibold text-white">
+    {/* A <p>, not an <h2>: the global h2 size in globals.css would override text-[15px]. */}
+    <p id="assistant-title" className="m-0 text-[15px] font-semibold leading-tight text-white">
       {lang === "es" ? "Asistente" : "Assistant"}
-    </h2>
+    </p>
 
     
   </div>
