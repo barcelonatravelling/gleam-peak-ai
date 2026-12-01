@@ -5,7 +5,7 @@ type LegalDoc = {
   title: string;
   intro: string;
   updated: string;
-  sections: { title: string; body: string[] }[];
+  sections: { title: string; body: string[]; id?: string }[];
 };
 
 // Full company details (art. 10 LSSI) live only in the legal notice; privacy and terms name the company and link to it.
@@ -28,7 +28,7 @@ export const privacy: Record<Lang, LegalDoc> = {
         body: [
           "Los datos que introduces en el formulario de contacto: nombre, organización, correo profesional, tipo de colaboración y mensaje.",
           "Los mensajes que escribes en el asistente de la web. No los guardamos. Se envían a OpenAI para generar la respuesta, y OpenAI puede conservarlos temporalmente según sus condiciones.",
-          "Este sitio no utiliza cookies de analítica ni de publicidad. Para saber qué páginas se visitan usamos Vercel Web Analytics y Cloudflare Web Analytics, que no instalan cookies ni identifican a las personas: solo registran datos agregados como la página vista, el país, el tipo de dispositivo y la web de procedencia. El idioma se elige con la dirección de la página (/en para inglés), sin guardar nada en tu navegador. Más detalle en la Política de cookies.",
+          "Este sitio no utiliza cookies de analítica ni de publicidad. Para saber qué páginas se visitan usamos Vercel Web Analytics y Cloudflare Web Analytics, que no instalan cookies ni identifican a las personas: solo registran datos agregados como la página vista, el país, el tipo de dispositivo y la web de procedencia. El idioma se elige con la dirección de la página (/en para inglés), sin guardar nada en tu navegador. Más detalle en el apartado «Cookies».",
         ],
       },
       {
@@ -39,13 +39,22 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
-        title: "4. Conservación",
+        id: "cookies",
+        title: "4. Cookies",
+        body: [
+          "No usamos cookies de analítica, de publicidad ni de redes sociales, y no guardamos nada en tu navegador para seguirte. Vercel Web Analytics y Cloudflare Web Analytics no instalan cookies: solo cuentan datos agregados, como la página vista, el país o el tipo de dispositivo.",
+          "Cloudflare, que protege el sitio frente a tráfico malicioso, puede instalar una cookie técnica (por ejemplo, __cf_bm) para distinguir personas de robots. Es necesaria para la seguridad del sitio, dura como máximo 30 minutos y no se usa para seguirte.",
+          "Por eso no mostramos un aviso de cookies: la ley (artículo 22.2 de la LSSI) solo exige pedir consentimiento para cookies que no son necesarias. Si en el futuro añadimos alguna herramienta que las use, te pediremos permiso antes de activarla. Puedes borrar o bloquear las cookies desde la configuración de tu navegador.",
+        ],
+      },
+      {
+        title: "5. Conservación",
         body: [
           "Conservamos los datos mientras dure la conversación y, después, solo durante el tiempo necesario para atender posibles obligaciones legales.",
         ],
       },
       {
-        title: "5. Destinatarios y proveedores",
+        title: "6. Destinatarios y proveedores",
         body: [
           "No cedemos tus datos a terceros salvo obligación legal.",
           "Para operar el sitio utilizamos proveedores que actúan como encargados del tratamiento: Web3Forms, que recibe el formulario y lo reenvía a nuestro correo; OpenAI, que genera las respuestas del asistente; Vercel, que aloja el sitio y ofrece la analítica sin cookies, y Cloudflare, que protege el sitio frente a tráfico malicioso y ofrece también analítica sin cookies.",
@@ -53,7 +62,7 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
-        title: "6. Tus derechos",
+        title: "7. Tus derechos",
         body: [
           "Puedes solicitar el acceso, la rectificación, la supresión, la limitación o la portabilidad de tus datos, oponerte a su tratamiento y retirar tu consentimiento escribiendo a hello@gleampeak.ai.",
           "Si consideras que no hemos atendido tus derechos, puedes presentar una reclamación ante la Agencia Española de Protección de Datos (www.aepd.es).",
@@ -79,7 +88,7 @@ export const privacy: Record<Lang, LegalDoc> = {
         body: [
           "The data you enter in the contact form: name, organisation, work email, type of collaboration and message.",
           "The messages you write in the website assistant. We do not store them. They are sent to OpenAI to generate the reply, and OpenAI may retain them temporarily under its terms.",
-          "This website does not use analytics or advertising cookies. To learn which pages are visited we use Vercel Web Analytics and Cloudflare Web Analytics, which set no cookies and do not identify individuals: they only record aggregated data such as the page viewed, country, device type and referring site. The language is chosen through the page address (/en for English), with nothing stored in your browser. More detail in the Cookie policy.",
+          "This website does not use analytics or advertising cookies. To learn which pages are visited we use Vercel Web Analytics and Cloudflare Web Analytics, which set no cookies and do not identify individuals: they only record aggregated data such as the page viewed, country, device type and referring site. The language is chosen through the page address (/en for English), with nothing stored in your browser. More detail in the «Cookies» section.",
         ],
       },
       {
@@ -90,13 +99,22 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
-        title: "4. Retention",
+        id: "cookies",
+        title: "4. Cookies",
+        body: [
+          "We do not use analytics, advertising or social media cookies, and we store nothing in your browser to track you. Vercel Web Analytics and Cloudflare Web Analytics set no cookies: they only count aggregated data such as the page viewed, country or device type.",
+          "Cloudflare, which protects the site against malicious traffic, may set a technical cookie (for example, __cf_bm) to tell people from bots. It is needed for the security of the site, lasts at most 30 minutes and is not used to track you.",
+          "That is why we show no cookie banner: Spanish law (article 22.2 LSSI) only requires consent for cookies that are not necessary. If we ever add a tool that uses them, we will ask for your permission before turning it on. You can delete or block cookies in your browser settings.",
+        ],
+      },
+      {
+        title: "5. Retention",
         body: [
           "We keep the data for as long as the conversation lasts and, afterwards, only for as long as needed to meet possible legal obligations.",
         ],
       },
       {
-        title: "5. Recipients and providers",
+        title: "6. Recipients and providers",
         body: [
           "We do not share your data with third parties unless required by law.",
           "To run the website we use providers acting as data processors: Web3Forms, which receives the form and forwards it to our inbox; OpenAI, which generates the assistant's replies; Vercel, which hosts the site and provides the cookieless analytics; and Cloudflare, which protects the site against malicious traffic and also provides cookieless analytics.",
@@ -104,7 +122,7 @@ export const privacy: Record<Lang, LegalDoc> = {
         ],
       },
       {
-        title: "6. Your rights",
+        title: "7. Your rights",
         body: [
           "You can request access, rectification, erasure, restriction or portability of your data, object to its processing and withdraw your consent by writing to hello@gleampeak.ai.",
           "If you believe we have not respected your rights, you can lodge a complaint with the Spanish Data Protection Agency (www.aepd.es).",
@@ -270,90 +288,3 @@ export const legalNotice: Record<Lang, LegalDoc> = {
   },
 };
 
-// Cookie policy. The site sets no analytics or advertising cookies, so no consent banner is shown.
-// If a tool that sets non-essential cookies (e.g. Google Analytics, embedded videos) is ever added,
-// a consent banner with accept / reject / settings must be added before it loads (art. 22.2 LSSI).
-export const cookies: Record<Lang, LegalDoc> = {
-  es: {
-    eyebrow: "Gleam Peak AI",
-    title: "Política de cookies",
-    intro: "Qué cookies y tecnologías parecidas usa este sitio web de Gleam Peak AI, S.L. y por qué no te mostramos un aviso para aceptarlas.",
-    updated: "Última actualización: diciembre de 2026",
-    sections: [
-      {
-        title: "1. Qué es una cookie",
-        body: [
-          "Una cookie es un pequeño archivo que una web guarda en tu navegador para recordar información, por ejemplo para medir visitas o mostrar publicidad.",
-        ],
-      },
-      {
-        title: "2. Cookies que usamos",
-        body: [
-          "No usamos cookies de analítica, de publicidad ni de redes sociales, y no guardamos nada en tu navegador para seguirte.",
-          "Para saber qué páginas se visitan usamos Vercel Web Analytics y Cloudflare Web Analytics. No instalan cookies ni identifican a las personas: solo cuentan datos agregados, como la página vista, el país o el tipo de dispositivo.",
-          "Cloudflare, que protege el sitio frente a tráfico malicioso, puede instalar una cookie técnica (por ejemplo, __cf_bm) para distinguir personas de robots. Es necesaria para la seguridad del sitio, dura como máximo 30 minutos y no se usa para seguirte.",
-        ],
-      },
-      {
-        title: "3. Por qué no hay aviso de cookies",
-        body: [
-          "La ley (artículo 22.2 de la LSSI) solo exige pedir tu consentimiento para cookies que no son necesarias. Como este sitio solo puede usar cookies técnicas de seguridad, no te pedimos que aceptes ni rechaces nada.",
-          "Si en el futuro añadimos alguna herramienta que use cookies no necesarias, te pediremos permiso antes de activarla y actualizaremos esta política.",
-        ],
-      },
-      {
-        title: "4. Cómo borrar o bloquear cookies",
-        body: [
-          "Puedes borrar o bloquear las cookies desde la configuración de tu navegador. Si bloqueas la cookie técnica de Cloudflare, puede que el sitio te pida una comprobación adicional.",
-        ],
-      },
-      {
-        title: "5. Contacto",
-        body: [
-          "Para cualquier duda, escríbenos a hello@gleampeak.ai. Los datos del titular están en el Aviso legal y el resto del tratamiento de datos, en la Política de privacidad.",
-        ],
-      },
-    ],
-  },
-  en: {
-    eyebrow: "Gleam Peak AI",
-    title: "Cookie policy",
-    intro: "Which cookies and similar technologies this website of Gleam Peak AI, S.L. uses, and why we do not show you a banner to accept them.",
-    updated: "Last updated: December 2026",
-    sections: [
-      {
-        title: "1. What a cookie is",
-        body: [
-          "A cookie is a small file that a website stores in your browser to remember information, for example to measure visits or show advertising.",
-        ],
-      },
-      {
-        title: "2. Cookies we use",
-        body: [
-          "We do not use analytics, advertising or social media cookies, and we store nothing in your browser to track you.",
-          "To learn which pages are visited we use Vercel Web Analytics and Cloudflare Web Analytics. They set no cookies and do not identify individuals: they only count aggregated data such as the page viewed, country or device type.",
-          "Cloudflare, which protects the site against malicious traffic, may set a technical cookie (for example, __cf_bm) to tell people from bots. It is needed for the security of the site, lasts at most 30 minutes and is not used to track you.",
-        ],
-      },
-      {
-        title: "3. Why there is no cookie banner",
-        body: [
-          "Spanish law (article 22.2 LSSI) only requires your consent for cookies that are not necessary. Since this site can only use technical security cookies, we do not ask you to accept or reject anything.",
-          "If we ever add a tool that uses non-necessary cookies, we will ask for your permission before turning it on and update this policy.",
-        ],
-      },
-      {
-        title: "4. How to delete or block cookies",
-        body: [
-          "You can delete or block cookies in your browser settings. If you block Cloudflare's technical cookie, the site may ask you for an extra check.",
-        ],
-      },
-      {
-        title: "5. Contact",
-        body: [
-          "For any question, write to hello@gleampeak.ai. The owner's details are in the Legal notice and everything else about personal data is in the Privacy policy.",
-        ],
-      },
-    ],
-  },
-};

@@ -12,7 +12,6 @@ export type RouteKey =
   | "privacy"
   | "terms"
   | "legalNotice"
-  | "cookies"
   | "techDesign"
   | "articleAuthorise"
   | "articleAiAct"
@@ -31,7 +30,6 @@ export const routes: Record<Lang, Record<RouteKey, string>> = {
     privacy: "/privacy",
     terms: "/terms",
     legalNotice: "/aviso-legal",
-    cookies: "/cookies",
     techDesign: "/diseno-tecnico",
     articleAuthorise: "/recursos/autorizar-operaciones-agentes-ia",
     articleAiAct: "/recursos/supervision-humana-registros-reglamento-ia",
@@ -49,7 +47,6 @@ export const routes: Record<Lang, Record<RouteKey, string>> = {
     privacy: "/en/privacy",
     terms: "/en/terms",
     legalNotice: "/en/legal-notice",
-    cookies: "/en/cookies",
     techDesign: "/en/technical-design",
     articleAuthorise: "/en/resources/authorising-ai-agent-operations",
     articleAiAct: "/en/resources/human-oversight-logs-ai-act",

@@ -358,6 +358,7 @@ a.card:hover::before, .card-link:hover::before { opacity: 1; }
 /* Legal */
 /* Same left edge as every other page; only the reading width is limited */
 .legal > * { max-width: 800px; }
+.legal section[id] { scroll-margin-top: 6rem; }
 .legal h2 { margin-top: 2.5rem; font-size: 1.5rem; line-height: 1.2; max-width: none; }
 .legal p, .legal li { color: var(--muted); }
 .legal .lead { color: var(--muted); }

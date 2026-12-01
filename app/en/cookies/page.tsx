@@ -1,8 +1,6 @@
-import { LegalPage } from "@/components/site/LegalPage";
-import { pageMetadata } from "@/components/site/seo";
+import { permanentRedirect } from "next/navigation";
 
-export const metadata = pageMetadata("en", "cookies");
-
+// The cookie policy now lives as a section of the privacy policy.
 export default function Page() {
-  return <LegalPage kind="cookies" />;
+  permanentRedirect("/en/privacy#cookies");
 }
