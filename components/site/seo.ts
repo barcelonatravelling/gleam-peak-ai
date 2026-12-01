@@ -66,6 +66,7 @@ const pages: Record<Lang, Record<RouteKey, PageMeta>> = {
       description: "Cómo trata Gleam Peak AI los datos del formulario de contacto y del asistente de la web.",
     },
     terms: { title: "Términos de uso", description: "Condiciones de uso del sitio web de Gleam Peak AI." },
+    legalNotice: { title: "Aviso legal", description: "Datos del titular del sitio web: Gleam Peak AI, S.L." },
     techDesign: {
       title: "Diseño técnico de Gleam Peak Control y Gleam Peak Passport",
       description:
@@ -119,6 +120,7 @@ const pages: Record<Lang, Record<RouteKey, PageMeta>> = {
       description: "How Gleam Peak AI handles data from the contact form and the website assistant.",
     },
     terms: { title: "Terms of use", description: "Terms of use of the Gleam Peak AI website." },
+    legalNotice: { title: "Legal notice", description: "Details of the website owner: Gleam Peak AI, S.L." },
     techDesign: {
       title: "Technical design of Gleam Peak Control and Gleam Peak Passport",
       description:
